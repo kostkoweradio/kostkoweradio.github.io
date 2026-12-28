@@ -1,5 +1,17 @@
 [
   {
+    "version": "17.7",
+    "date": "2026-12-27",
+    "size": "42.18MB",
+    "ramMinGB": 0.5,
+    "ramLabel": "512MB+",
+    "androidMin": 8.0,
+    "androidLabel": "8.0+",
+    "note": "Aktualizuj na bieżąco, w przeciwnym razie aplikacja stanie się niestabilna.",
+    "changelog": "Rozbudowa wyglądu aplikacji i poprawki działania.",
+    "downloadUrl": "https://download.kostkoweradio.pages.dev/kostkowe-radio_v17.7.apk"
+  },
+  {
     "version": "17.2",
     "date": "2026-10-31",
     "size": "36.93MB",
